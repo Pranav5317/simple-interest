@@ -1,15 +1,26 @@
-git branch -avv
-  bug-fix-typo                e9bb989 Add bug-fix-typo change for merge test
-* main                        5e6426f [origin/main] Update branch status output
-  master                      5aff3e6 [origin/master] Add forked-repo output for Task 6
-  remotes/fork/HEAD           -> fork/main
-  remotes/fork/bug-fix-revert 5e6426f Update branch status output
-  remotes/fork/main           ad95b0a Create close_pr.yml
-  remotes/origin/main         5e6426f Update branch status output
-  remotes/origin/master       5aff3e6 Add forked-repo output for Task 6
+git branch -a
+  bug-fix-revert
+  bug-fix-typo
+* main
+  master
+  remotes/fork/HEAD -> fork/main
+  remotes/fork/bug-fix-revert
+  remotes/fork/main
+  remotes/origin/main
+  remotes/origin/master
 
 git status
 On branch main
 Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+git checkout bug-fix-revert
+Switched to branch 'bug-fix-revert'
+Your branch is up to date with 'fork/bug-fix-revert'.
+
+git status
+On branch bug-fix-revert
+Your branch is up to date with 'fork/bug-fix-revert'.
 
 nothing to commit, working tree clean

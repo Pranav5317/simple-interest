@@ -3,13 +3,7 @@
 Thanks for your interest in contributing to this project.
 
 ## Contributions Welcome
-The following are welcome:
-- Contributions
-- Bug reports
-- Bug fixes
-- Documentation improvements
-- Enhancements
-- Ideas and suggestions
+All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
 
 ## How to Contribute
 1. Fork the repository.

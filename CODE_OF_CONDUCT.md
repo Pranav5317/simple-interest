@@ -24,6 +24,13 @@ This Code of Conduct applies within project spaces and in public spaces when som
 Report unacceptable behavior to: maintainers@example.com.
 All reports will be reviewed and handled fairly and promptly.
 
+## Enforcement Guidelines
+Project maintainers will follow these Community Impact Guidelines when deciding consequences for behavior that violates this Code of Conduct:
+- Correction
+- Warning
+- Temporary ban
+- Permanent ban
+
 ## Attribution
 This Code of Conduct is adapted from the Contributor Covenant, version 2.1:
 https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
